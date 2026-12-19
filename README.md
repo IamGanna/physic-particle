@@ -5,6 +5,14 @@
 
 A fullscreen 2D particle simulation in C++ and OpenGL. Particles move inside a box, bounce off the walls, and collide with each other. Click anywhere to add a new particle.
 
+## Screenshot
+
+To show a screenshot here, run the program, press Win+Shift+S to capture the screen, save the image as `screenshot.png` in this folder, and add this line under this heading:
+
+```
+![Particle simulation](screenshot.png)
+```
+
 ## Controls
 
 | Input | Action |
